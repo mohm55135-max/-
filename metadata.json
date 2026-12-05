@@ -1,0 +1,6 @@
+{
+  "name": "أفعى المراحل - لعبة الثعبان",
+  "description": "لعبة ثعبان ممتعة بتحديات وكرات متنوعة عبر ست مراحل متدرجة الصعوبة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
